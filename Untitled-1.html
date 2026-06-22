@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Father's Day Dad!</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            animation: popUp 1s ease;
+            max-width: 600px;
+        }
+
+        h1 {
+            color: #1e3c72;
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 1.3em;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .heart {
+            color: red;
+            font-size: 3em;
+            animation: beat 1s infinite;
+        }
+
+        button {
+            margin-top: 25px;
+            padding: 12px 25px;
+            font-size: 1em;
+            border: none;
+            border-radius: 30px;
+            background: #1e3c72;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #2a5298;
+            transform: scale(1.05);
+        }
+
+        @keyframes beat {
+            50% {
+                transform: scale(1.2);
+            }
+        }
+
+        @keyframes popUp {
+            from {
+                transform: scale(0);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .hidden-message {
+            display: none;
+            margin-top: 20px;
+            font-size: 1.2em;
+            color: #1e3c72;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Happy Father's Day, Dad! 🎉</h1>
+        <p>
+            Thank you for all the sacrifices you've made,
+            for always supporting me, and for being someone
+            I can look up to every day.
+        </p>
+
+        <div class="heart">❤️</div>
+
+        <button onclick="showMessage()">
+            Click for a Surprise!
+        </button>
+
+        <div class="hidden-message" id="message">
+            I may not say it enough, but I love you and appreciate everything you do for our family. ❤️
+            <br><br>
+            You're not just my father, you're my hero.
+        </div>
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
